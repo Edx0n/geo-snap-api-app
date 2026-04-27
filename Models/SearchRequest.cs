@@ -1,0 +1,1 @@
+namespace GeoSnap.Models; public record SearchRequest(double Lat, double Lon, double RadiusKm);

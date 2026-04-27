@@ -1,0 +1,1 @@
+namespace GeoSnap.Models; public record GeoPoint(string Id, string Name, string Category, double Latitude, double Longitude);
